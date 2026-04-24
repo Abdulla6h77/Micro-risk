@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+streamlit
+plotly
+pandas
+numpy
+requests
+python-dotenv
+fredapi
+scikit-learn
+xgboost
+shap
+matplotlib
+

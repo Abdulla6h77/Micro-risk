@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+devpost/
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Streamlit / app state
+.streamlit/secrets.toml
+
+# Generated data artifacts
+data/fred_indicators.csv
+data/sector_stocks.csv
+data/noaa_disasters.csv
+data/tariff_exposure.csv
+data/master_dataset.csv
+data/pipeline_status.json
+
+# Model artifacts
+model/*.pkl
+model/*.png
+model/.mplconfig/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
